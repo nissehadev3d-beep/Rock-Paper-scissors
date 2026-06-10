@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rock Paper Scissors - UI Edition</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <div class="game-container">
+        <h2 class="game-title">Rock Paper Scissors</h2>
+        <p id="round-counter">Round: 1 / 5</p>
+        
+        <div class="scoreboard">
+            <div class="score-box"><strong>Player:</strong> <span id="player-score-ui">0</span></div>
+            <div class="score-box"><strong>Computer:</strong> <span id="computer-score-ui">0</span></div>
+        </div>
+
+        <input type="text" id="user-input" placeholder="Please enter rock, paper, or scissors">
+        <button id="play-btn">Play Round</button>
+
+        <p id="game-status"></p>
+    </div>
+
+</body>
+</html>
